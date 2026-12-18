@@ -851,15 +851,29 @@ z-index: 2;}
     font-size: 16px;
   }
 
-  /* Icon order: rhombus, search, star (if logged in), bag, profile */
+  /* Hide search. Rhombus moves next to AG. Swap bag and profile. */
   .right-icons form {
-    display: flex;
-    order: 2;
-    width: 22px;
-    height: 22px;
-    margin: 0;
-    align-items: center;
-    justify-content: center;
+    display: none;
+  }
+
+  .right-icons a[title="Shop All"] {
+    display: none !important;
+  }
+
+  .nav-links {
+    margin-left: 0;
+  }
+
+  .right-icons a[href="starredpage.html"] {
+    display: none !important;
+  }
+
+  .right-icons .shopping_bag-icon {
+    order: 4;
+  }
+
+  .right-icons .login-icon {
+    order: 3;
   }
 
   .search-wrapper {
@@ -888,23 +902,6 @@ z-index: 2;}
     width: 16px !important;
     height: 16px !important;
     fill: #000;
-  }
-
-  .right-icons a[title="Shop All"] {
-    order: 1;
-    margin-left: 10px;
-  }
-
-  .right-icons a[href="starredpage.html"] {
-    order: 3;
-  }
-
-  .right-icons .shopping_bag-icon {
-    order: 4;
-  }
-
-  .right-icons .login-icon {
-    order: 5;
   }
 
   .search-wrapper {
@@ -949,7 +946,7 @@ z-index: 2;}
     height: auto;
     margin-left: 0.01px;
     margin-right: 0.01px;
-    margin-bottom: 300px;
+    margin-bottom: 150px;
     max-width: 100%;
   }
 
@@ -1179,7 +1176,7 @@ z-index: 2;}
     width: calc(100% - 0.02px);
     margin-left: 0.01px;
     margin-right: 0.01px;
-    margin-bottom: 300px;
+    margin-bottom: 150px;
   }
 
   .windows-image-container,
