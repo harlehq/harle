@@ -769,8 +769,8 @@ z-index: 2;}
     gap: 0;
     box-sizing: border-box;
     position: relative;
-    max-height: 40px;
-    height: 40px;
+    max-height: 41px;
+    height: 41px;
   }
 
   .nav-links {
@@ -949,7 +949,7 @@ z-index: 2;}
     height: auto;
     margin-left: 0.01px;
     margin-right: 0.01px;
-    margin-bottom: 75px;
+    margin-bottom: 300px;
     max-width: 100%;
   }
 
@@ -978,39 +978,41 @@ z-index: 2;}
     display: inline-block !important;
   }
 
-  /* Windows containers: force left alignment */
+  /* Windows containers: centered, slightly wider */
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
     position: relative !important;
-    width: 70% !important;
+    width: 80% !important;
     max-width: none !important;
     height: 350px !important;
     top: auto !important;
-    left: 0 !important;
+    left: auto !important;
     right: auto !important;
-    margin: 0 0 10px 0 !important;
-    margin-left: 0 !important;
-    margin-right: auto !important;
+    margin: 0 auto 10px auto !important;
     display: block !important;
-    float: left !important;
+    float: none !important;
     clear: both !important;
     box-sizing: border-box;
     transform: none !important;
   }
 
   .windows-image-container-1 {
-    margin-left: 0 !important;
-    margin-right: auto !important;
-    margin-bottom: 10px !important;
-    float: left !important;
+    margin: 0 auto 10px auto !important;
+    float: none !important;
   }
 
   .windows-image-container-2 {
+    margin: 0 auto 125px auto !important;
+    float: none !important;
+  }
+
+  .windows-image-container.enlarged {
+    width: 100% !important;
+    max-width: none !important;
+    height: 360px !important;
     margin-left: 0 !important;
-    margin-right: auto !important;
-    margin-bottom: 135px !important;
-    float: left !important;
+    margin-right: 0 !important;
   }
 
   /* Clear floats so content below drops under both */
@@ -1052,7 +1054,7 @@ z-index: 2;}
   }
 
   .newsletter-section {
-    margin: 12px auto 20px auto !important;
+    margin: 12px auto 15px auto !important;
     padding: 0 10px;
     max-width: 100%;
     clear: both;
@@ -1177,26 +1179,25 @@ z-index: 2;}
     width: calc(100% - 0.02px);
     margin-left: 0.01px;
     margin-right: 0.01px;
-    margin-bottom: 75px;
+    margin-bottom: 300px;
   }
 
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
-    width: 70% !important;
+    width: 80% !important;
     max-width: none !important;
     height: 350px !important;
-    float: left !important;
+    float: none !important;
     display: block !important;
-    margin: 0 0 10px 0 !important;
-    margin-left: 0 !important;
-    margin-right: auto !important;
-    left: 0 !important;
+    margin: 0 auto 10px auto !important;
+    left: auto !important;
   }
 
   .windows-image-container-2 {
-    margin-left: 0.01px !important;
-    margin-bottom: 135px !important;
+    margin: 0 auto 125px auto !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
   }
 
   .windows-image-content img {
