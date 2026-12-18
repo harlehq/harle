@@ -762,9 +762,9 @@ z-index: 2;}
     align-items: center;
     padding: 12px 15px;
     max-width: none;
-    width: calc(100% - 20px);
-    margin-left: 10px;
-    margin-right: 10px;
+    width: calc(100% - 2px);
+    margin-left: 1px;
+    margin-right: 1px;
     flex-wrap: wrap;
     gap: 6px;
     box-sizing: border-box;
@@ -868,10 +868,11 @@ z-index: 2;}
   .dropdown::before { display: none; }
 
   .image-container-1 {
-    width: calc(100% - 20px);
+    width: calc(100% - 2px);
     height: auto;
-    margin-left: 10px;
-    margin-right: 10px;
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-bottom: 25px;
     max-width: 100%;
   }
 
@@ -882,42 +883,47 @@ z-index: 2;}
     box-sizing: border-box;
   }
 
-  div[style*="bottom:calc(63.3%"] a {
-    font-size: 12px !important;
-    letter-spacing: 0.5px !important;
-    padding: 0 8px;
-    white-space: normal;
+  /* DROP 01 text: one line, directly above bottom border with 2px margin */
+  div[style*="bottom:calc(63.3%"] {
+    bottom: 2px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 100%;
+    text-align: center;
   }
 
-  /* Windows containers: force same line, matching side margins */
+  div[style*="bottom:calc(63.3%"] a {
+    font-size: 11px !important;
+    letter-spacing: 0.5px !important;
+    padding: 0 4px;
+    white-space: nowrap !important;
+    margin-bottom: 2px !important;
+    display: inline-block !important;
+  }
+
+  /* Windows containers: stacked, centered, ~25% bigger */
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
     position: relative !important;
-    width: calc(50% - 15px) !important;
-    max-width: none !important;
-    height: 180px !important;
+    width: 62% !important;
+    max-width: 260px !important;
+    height: 300px !important;
     top: auto !important;
     left: auto !important;
     right: auto !important;
-    margin-top: 8px !important;
-    margin-bottom: 50px !important;
+    margin: 0 auto 10px auto !important;
     display: block !important;
-    float: left !important;
-    vertical-align: top;
+    float: none !important;
+    clear: both !important;
     box-sizing: border-box;
   }
 
-  .windows-image-container-1 {
-    margin-left: 10px !important;
-    margin-right: 5px !important;
-    clear: none !important;
-  }
-
+  .windows-image-container-1,
   .windows-image-container-2 {
-    margin-left: 5px !important;
-    margin-right: 10px !important;
-    clear: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    margin-bottom: 10px !important;
   }
 
   /* Clear floats so content below drops under both */
@@ -927,12 +933,15 @@ z-index: 2;}
   }
 
   .windows-image-container.enlarged {
-    width: 48% !important;
-    height: 220px !important;
+    width: calc(100% - 20px) !important;
+    max-width: none !important;
+    height: 360px !important;
+    margin-left: 10px !important;
+    margin-right: 10px !important;
   }
 
   .windows-image-content img {
-    max-height: 120px;
+    max-height: 220px;
     object-fit: contain;
   }
 
@@ -945,7 +954,7 @@ z-index: 2;}
     top: auto !important;
     font-size: 24px !important;
     text-align: right !important;
-    margin: -40px 4px 8px auto !important;
+    margin: -10px 4px 8px auto !important;
     display: block !important;
     clear: both !important;
     transform: none !important;
@@ -1015,9 +1024,9 @@ z-index: 2;}
 
 @media (max-width: 480px) {
   .navbar {
-    width: calc(100% - 20px);
-    margin-left: 10px;
-    margin-right: 10px;
+    width: calc(100% - 2px);
+    margin-left: 1px;
+    margin-right: 1px;
     padding: 12px 15px;
   }
 
@@ -1041,32 +1050,25 @@ z-index: 2;}
   }
 
   .image-container-1 {
-    width: calc(100% - 20px);
-    margin-left: 10px;
-    margin-right: 10px;
+    width: calc(100% - 2px);
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-bottom: 25px;
   }
 
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
-    width: calc(50% - 15px) !important;
-    height: 150px !important;
-    float: left !important;
+    width: 65% !important;
+    max-width: 240px !important;
+    height: 260px !important;
+    float: none !important;
     display: block !important;
-  }
-
-  .windows-image-container-1 {
-    margin-left: 10px !important;
-    margin-right: 5px !important;
-  }
-
-  .windows-image-container-2 {
-    margin-left: 5px !important;
-    margin-right: 10px !important;
+    margin: 0 auto 10px auto !important;
   }
 
   .windows-image-content img {
-    max-height: 100px;
+    max-height: 130px;
   }
 
   .call-me-harle {
@@ -1214,7 +1216,7 @@ z-index: 2;}
 
 <div class="windows-image-container windows-image-container-1" id="WindowsimgContainer1">
 <div class="title-bar" id="titleBar1">
-<span class="title">DROP 02</span>
+<span class="title">"DROP 01"</span>
 <div class="buttons">
 <button class="btn minimize-btn" id="minBtn1" onclick="toggleMinimize('WindowsimgContainer1')"></button>
 <button class="btn maximize-btn" id="maxBtn1" onclick="toggleEnlarge('WindowsimgContainer1', 'maxBtn1')"></button>
