@@ -5,58 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
 <style>
-#password-gate {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-}
 
-.password-box {
-  text-align: center;
-  border: 2px solid #000;
-  padding: 40px;
-  font-family: Arial, sans-serif;
-}
-
-.password-box h2 {
-  margin-top: 0;
-  text-transform: uppercase;
-}
-
-.password-box input {
-  padding: 10px;
-  font-size: 16px;
-  border: 1px solid #000;
-  margin: 10px 0;
-  width: 200px;
-}
-
-.password-box button {
-  padding: 10px 20px;
-  background: #000;
-  color: #fff;
-  border: none;
-  cursor: pointer;
-  text-transform: uppercase;
-}
-
-.password-box button:hover {
-  background: #333;
-}
-
-#error-msg {
-  color: red;
-  font-size: 14px;
-  height: 20px;
-}
 
 
 /*This is the Navigation Bar section*/
@@ -140,6 +91,31 @@ position: relative;}
 {width: 22px;
 height: 22px;}
 
+.shopping_bag-badge {
+  position: absolute;
+  top: -10px;
+  right: -8px;
+  width: 16px;
+  height: 16px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #fff;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font-family: Arial, sans-serif;
+  z-index: 1;
+  line-height: 1;
+  text-align: center;
+  box-sizing: border-box;
+}
+.shopping_bag-badge:empty {
+  display: none;
+}
+
 .search-icon, .star-icon, .shopping_bag-icon, .login
 {font-size: 24px;
 color: #000;
@@ -165,8 +141,7 @@ display: flex;
 align-items: center;
 background: white;
 border-radius: 0;
-border: 1px solid #ccc;
-overflow: hidden;}
+border: 1px solid #ccc;}
 
 .search-input 
 {width: 100%;
@@ -320,7 +295,7 @@ right: auto;
 {margin-top: 10px;
 margin-left: 0px;
 margin-right: 0px;
-margin-bottom: 100px;
+margin-bottom: 0px;
 height: 4400px;
 width: 3009px; 
 box-sizing: border-box;
@@ -351,13 +326,13 @@ z-index: 3;}
 {width: 700px;
 height: 800px;
 top: 150px;
-left: calc(50% - 1000px);}
+right: calc(50% - 1000px);}
 
 .windows-image-container-2 
 {width: 700px;
 height: 800px;
 top: 150px;
-right: calc(50% - 1000px);}
+left: calc(50% - 1000px);}
 
 .title-bar 
 {background: linear-gradient(to right, #000080, #1084d0);
@@ -472,7 +447,8 @@ max-height: 80%;}
 
 body
 {position: relative;
-padding-bottom: 0px;}
+padding-bottom: 5px;
+margin-bottom: 0px;}
 
 .nav-item 
 {position: relative;}
@@ -557,6 +533,8 @@ display: inline-block;}
 .image-container-2 
 {margin-top: 40px;
 margin-left: 0px;
+height: 100px;
+width: 300px; 
 margin-right: 0px;
 margin-bottom: 40px;
 box-sizing: border-box;
@@ -567,13 +545,14 @@ overflow: visible;}
 
 .image-2
 {width: 100%;
-height: 100%;
 object-fit: cover;
 display: block;
 z-index: 2;}
 
 .bottom-navbar {
   margin-top: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -629,6 +608,10 @@ z-index: 2;}
 
 .bottom-navbar .nav-item:hover > .dropdown.dropup {
   display: block;
+}
+
+.bottom-navbar .boutique-dropup {
+  width: 250px;   /* or whatever width you want */
 }
 
 .bottom-navbar .dropdown.dropup::before {
@@ -690,25 +673,243 @@ z-index: 2;}
   text-transform: none;
 }
 
+/* Newsletter Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+}
 
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 40px 30px;
+  border: 2px solid #000;
+  width: 90%;
+  max-width: 420px;
+  position: relative;
+  font-family: Arial, sans-serif;
+  text-align: left;
+}
 
+.modal-content h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
 
+.modal-content p {
+  margin: 0 0 24px 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.modal-content input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #333;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;
+}
+
+.close:hover {
+  color: #666;
+}
+
+/* ========== iPHONE / MOBILE RESPONSIVE ========== */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+    padding-bottom: 80px;
+  }
+
+  .navbar {
+    margin: 8px;
+    padding: 12px 14px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .logo-link {
+    font-size: 22px;
+  }
+
+  .logo-container {
+    position: static;
+    transform: none;
+    order: 1;
+    flex: 1;
+    text-align: center;
+  }
+
+  .right-icons {
+    gap: 8px;
+    order: 2;
+  }
+
+  .search-wrapper {
+    display: none;
+  }
+
+  .image-container-1 {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .image-1 {
+    width: 100%;
+    height: auto;
+    min-height: 60vh;
+    object-fit: cover;
+  }
+
+  /* Scale the DROP 01 overlay text */
+  div[style*="bottom:calc(63.3%"] a {
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+    padding: 0 12px;
+    white-space: normal;
+  }
+
+  .windows-image-container,
+  .windows-image-container-1,
+  .windows-image-container-2 {
+    position: relative !important;
+    width: 92% !important;
+    max-width: 400px;
+    height: 420px !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    margin: 16px auto;
+    display: block;
+  }
+
+  .windows-image-container.enlarged {
+    width: 96% !important;
+    height: 520px !important;
+  }
+
+  div[style*="call me harle"] {
+    position: relative !important;
+    right: auto !important;
+    bottom: auto !important;
+    font-size: 42px !important;
+    text-align: center;
+    margin: 20px auto;
+    display: block;
+    transform: none !important;
+    white-space: normal;
+  }
+
+  .newsletter-section {
+    margin: 20px auto 30px auto !important;
+    padding: 0 16px;
+    max-width: 100%;
+  }
+
+  .newsletter-section form {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .newsletter-section button {
+    width: 100%;
+  }
+
+  .bottom-navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 10px 8px;
+    background: #fff;
+    border-top: 2px solid #000;
+    z-index: 1002;
+  }
+
+  .bottom-nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bottom-nav-links a {
+    font-size: 13px;
+  }
+
+  .bottom-navbar .dropdown.dropup {
+    width: 220px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-link {
+    font-size: 18px;
+  }
+
+  .windows-image-container,
+  .windows-image-container-1,
+  .windows-image-container-2 {
+    height: 340px !important;
+  }
+
+  div[style*="call me harle"] {
+    font-size: 36px !important;
+  }
+
+  .bottom-nav-links a {
+    font-size: 11px;
+  }
+}
 </style>
 </head>
 <body>
 
-<div id="password-gate" style="display:none;">
-  <div class="password-box">
-    <h2>Enter Password</h2>
-    <input type="password" id="pw-input" placeholder="Password">
-    <button onclick="checkPassword()">Enter</button>
-    <p id="error-msg"></p>
-  </div>
-</div>
+
 
 <nav class="navbar">
 <ul class="nav-links">
-<li class="nav-item">
+  <li class="nav-item">
 <a href="ag.html" class="nav-link">AG</a>
 <div class="dropdown">
 <div class="dropdown-content">
@@ -725,10 +926,10 @@ z-index: 2;}
 </div> 
 
 <div class="right-icons">
-<a href="shop_all.html" class="star-icon" title="Shop All"> ♢ </a>
+<a href="shopall.html" class="star-icon" title="Shop All"> ♢ </a>
 <form action="/search" method="get">
 <div class="search-wrapper">
-<input type="search" class="search-input" name="q" placeholder="Search for a product..." />
+<input type="search" class="search-input" name="q" placeholder="Search for a product..." autocomplete="off" />
 <div class="search-icon">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
 <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
@@ -741,8 +942,8 @@ z-index: 2;}
 </div>
 </form>
 
-<a href="starred_page.html" class="star-icon"> ☆ </a>
-<a href="shopping_bag.html" class="shopping_bag-icon">
+<a href="starredpage.html" class="star-icon"> ☆ </a>
+<a href="shoppingbag.html" class="shopping_bag-icon">
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
 <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
 </svg>
@@ -763,13 +964,16 @@ z-index: 2;}
 
 
 <div id="main" class="main"></div>
-<div class="image-container-1">
+<div class="image-container-1" style="position:relative;">
 <img class="image-1" src="images/image-1.jpg">
+<div style="position:absolute;bottom:calc(63.3% + 40px);left:50%;transform:translateX(-50%);text-align:center;z-index:4;">
+  <a href="drop01.html" style="font-size:22px;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;font-family:sans-serif;color:maroon;text-decoration:none;display:block;">DROP 01 — NOW AVAILABLE</a>
+</div>
 </div>
 
 <div class="windows-image-container windows-image-container-1" id="WindowsimgContainer1">
 <div class="title-bar" id="titleBar1">
-<span class="title">"DROP 01"</span>
+<span class="title">DROP 02</span>
 <div class="buttons">
 <button class="btn minimize-btn" id="minBtn1" onclick="toggleMinimize('WindowsimgContainer1')"></button>
 <button class="btn maximize-btn" id="maxBtn1" onclick="toggleEnlarge('WindowsimgContainer1', 'maxBtn1')"></button>
@@ -777,7 +981,7 @@ z-index: 2;}
 </div>
 </div>
 <div class="windows-image-content">
-<img src="" />
+<img src="images/whiteimage.jpg" />
 </div>
 </div>
 
@@ -797,11 +1001,18 @@ z-index: 2;}
 
 
 
-<div class="image-container-2">
-<img class="image-2" src="">
+
+
+
+<div style="position:absolute; right:8px; bottom:690px; font-family:'Italianno', cursive; font-size:72px; font-weight:400; color:#111; z-index:10; pointer-events:none; white-space:nowrap; letter-spacing:1px; transform:rotate(-0.8deg);">call me harle</div>
+
+<div class="newsletter-section" style="max-width:800px;margin:-231px auto 40px auto;padding:0 20px;text-align:left;font-family:sans-serif;">
+  <h2 style="font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;font-family:sans-serif;">NEWSLETTER</h2>
+  <form id="newsletterFormInline" style="display:flex;gap:0;">
+    <input type="email" placeholder="EMAIL" required style="flex:1;padding:12px;border:1px solid #ccc;font-size:14px;box-sizing:border-box;" />
+    <button type="submit" style="padding:12px 24px;background:#000;color:#fff;border:none;font-size:14px;text-transform:uppercase;cursor:pointer;">SUBSCRIBE</button>
+  </form>
 </div>
-
-
 
 <nav class="bottom-navbar">
   <ul class="bottom-nav-links">
@@ -810,8 +1021,8 @@ z-index: 2;}
       <div class="dropdown dropup">
         <div class="dropdown-content">
           <ul class="category-list">
-            <li><a href="rings.html">BOUTIQUE LOCATOR</a></li>
-            <li><a href="beltchain.html">BOUTIQUE APPOINTMENT</a></li>
+            <li><a href="bookanappointment.html">BOOK AN APPOINTMENT</a></li>
+          
           </ul>
         </div>
       </div>
@@ -820,7 +1031,7 @@ z-index: 2;}
     
 
      <li class="nav-item">
-      <a href="#" class="nav-link">2026 MAISON HARLE</a>
+      <a href="https://www.instagram.com/maisonharlecom/" class="nav-link">2026 MAISON HARLE</a>
     </li>
 
     <li class="nav-item">
@@ -828,9 +1039,9 @@ z-index: 2;}
       <div class="dropdown dropup">
         <div class="dropdown-content">
           <ul class="category-list">
-            <li><a href="rings.html">TERMS </a></li>
-          <li><a href="beltchain.html">PRIVACY</a></li>
-            <li><a href="beltchain.html">RETURN POLICY</a></li>
+            <li><a href="terms.html">TERMS </a></li>
+          <li><a href="privacy.html">PRIVACY</a></li>
+            <li><a href="returnpolicy.html">RETURN POLICY</a></li>
           <li><a href="contact.html">CONTACT</a></li>
           </ul>
         </div>
@@ -842,9 +1053,9 @@ z-index: 2;}
       <div class="dropdown dropup">
         <div class="dropdown-content">
           <ul class="category-list">
-            <li><a href="rings.html">ABOUT </a></li>
-            <li><a href="beltchain.html">SOCIAL MEDIA</a></li>
-            <li><a href="beltchain.html">CAREERS</a></li>
+            <li><a href="about.html">ABOUT </a></li>
+            <li><a href="careers.html">CAREERS</a></li>
+            <li><a href="#" id="openNewsletter">SUBSCRIBE</a></li>
           </ul>
         </div>
       </div>
@@ -852,6 +1063,19 @@ z-index: 2;}
 
   </ul>
 </nav>
+
+<!-- Newsletter Modal -->
+<div id="newsletterModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>NEWSLETTER</h2>
+    <p>Stay up to date on sales, product releases, special offers and news by signing up for our newsletter.</p>
+    <form id="newsletterForm">
+      <input type="email" placeholder="EMAIL" required>
+      <button type="submit">SUBSCRIBE</button>
+    </form>
+  </div>
+</div>
 
 <script>
 const password = "harle";
@@ -867,8 +1091,8 @@ function checkPassword() {
 }
 
 // Show the gate immediately
-document.getElementById("password-gate").style.display = "flex";
-document.body.style.overflow = "hidden";
+// document.getElementById("password-gate").style.display = "flex";
+// document.body.style.overflow = "hidden";
 'use strict';
 document.documentElement.lang = navigator.language || navigator.userLanguage || 'en';
 
@@ -912,63 +1136,31 @@ function closeWindow(containerId) {
 document.getElementById(containerId).style.display = 'none';
 }
 
-const searchInput = document.querySelector('.search-input');
-const suggestions = document.querySelector('.suggestions ul');
-const searchForm = document.querySelector('.right-icons form');
-const searchwrapper = document.querySelector('.search-wrapper');
-const products = [
-'ring',
-'rings',
-'01 arle ring',
-'arle ring',
-'arle',
-'01',
-];
-
-searchInput.addEventListener('input', () => {
-const value = searchInput.value.trim().toLowerCase();
-suggestions.innerHTML = '';
-if (value) {
-const filtered = products.filter(product => product.toLowerCase().includes(value));
-filtered.forEach(product => {
-const li = document.createElement('li');
-li.textContent = product;
-li.addEventListener('click', () => {
-searchInput.value = product;
-suggestions.parentElement.style.display = 'none';
-searchForm.submit();
-});
-suggestions.appendChild(li);
-});
-suggestions.parentElement.style.display = filtered.length ? 'block' : 'none';
-} else {
-suggestions.parentElement.style.display = 'none';
-}
-});
-
-const searchWrapper = document.querySelector('.search-wrapper');
-document.addEventListener('click', (event) => {
-if (!searchWrapper.contains(event.target)) {
-suggestions.parentElement.style.display = 'none';
-}
-});
-
 function updateShoppingBagIcon() {
-const cart = JSON.parse(localStorage.getItem('shoppingBagItems')) || [];
-const bagIcon = document.querySelector('.shopping_bag-icon');
-const badge = document.getElementById('shopping_bag-badge');
-if (bagIcon) {
-if (cart.length > 0) {
-bagIcon.classList.add('filled');
-} else {
-bagIcon.classList.remove('filled');
+  const cart = JSON.parse(localStorage.getItem('shoppingBagItems')) || [];
+  const totalItems = cart.reduce((sum, item) => sum + (Number(item.quantity) || 1), 0);
+  const bagIcon = document.querySelector('.shopping_bag-icon');
+  const badge = document.getElementById('shopping_bag-badge');
+  if (bagIcon) {
+    if (totalItems > 0) {
+      bagIcon.classList.add('filled');
+    } else {
+      bagIcon.classList.remove('filled');
+    }
+  }
+  if (badge) {
+    if (totalItems > 0) {
+      badge.textContent = totalItems;
+      badge.style.display = 'inline';
+    } else {
+      badge.textContent = '';
+      badge.style.display = 'none';
+    }
+  }
 }
-}
-if (badge) {
-badge.textContent = cart.length;
-badge.style.display = cart.length > 0 ? 'block' : 'none';
-}
-}
+
+// Show correct bag count as soon as the homepage loads
+document.addEventListener('DOMContentLoaded', updateShoppingBagIcon);
 
 function toggleMenu() {
 var sidebar = document.getElementById("mySidebar");
@@ -1033,9 +1225,12 @@ const username = localStorage.getItem('username');
 
 function updateLoginIcon() {
   const icon = document.getElementById('loginIcon');
+  if (!icon) return;
   if (localStorage.getItem('loggedIn') === 'true') {
+    icon.href = 'myharle.html';
     icon.classList.add('logged-in');
   } else {
+    icon.href = 'login.html';
     icon.classList.remove('logged-in');
   }
 }
@@ -1043,6 +1238,64 @@ function updateLoginIcon() {
 // Run on page load
 document.addEventListener('DOMContentLoaded', updateLoginIcon);
 
+// Newsletter modal
+const modal = document.getElementById("newsletterModal");
+const openBtn = document.getElementById("openNewsletter");
+const closeBtn = document.querySelector("#newsletterModal .close");
+const inlineClose = document.getElementById("inlineClose");
+
+if (openBtn) {
+  openBtn.addEventListener("click", function(e) {
+    e.preventDefault();
+    modal.style.display = "block";
+  });
+}
+
+if (closeBtn) {
+  closeBtn.onclick = function() {
+    modal.style.display = "none";
+  };
+}
+
+if (inlineClose) {
+  inlineClose.onclick = function() {
+    document.getElementById("inlineNewsletter").style.display = "none";
+  };
+}
+
+window.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+};
+
+// Optional: prevent actual form submit for now (replace with your real newsletter service later)
+
+document.getElementById("newsletterFormInline")?.addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thanks — you're on the list.");
+  this.reset();
+});
+
+document.getElementById("newsletterForm")?.addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thanks — you're on the list.");
+  modal.style.display = "none";
+  this.reset();
+});
+
+
+<!-- Hide top navbar star icon unless logged in -->
+document.addEventListener('DOMContentLoaded', function() {
+  if (localStorage.getItem('loggedIn') !== 'true') {
+    document.querySelectorAll('a[href="starredpage.html"]').forEach(el => {
+      el.style.display = 'none';
+    });
+  }
+});
+<!-- End hide star icon -->
+
 </script>
+<script src="search.js"></script>
 </body>
 </html>
