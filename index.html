@@ -752,6 +752,1310 @@ z-index: 2;}
 @media (max-width: 768px) {
   body {
     overflow-x: hidden;
+    padding-bottom: 60px;
+  }
+
+  /* Compact top navbar — exact dimensions from reference */
+  .navbar {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 12px 15px;
+    max-width: none;
+    width: calc(100% - 20px);
+    margin-left: 10px;
+    margin-right: 10px;
+    flex-wrap: wrap;
+    gap: 6px;
+    box-sizing: border-box;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 6px;
+    order: 0;
+    margin: 0;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .logo-container {
+    position: static;
+    transform: none;
+    order: 1;
+    flex: 1;
+    text-align: center;
+  }
+
+  .logo-link {
+    font-size: 20px;
+  }
+
+  .right-icons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    order: 2;
+    margin: 0;
+  }
+
+  .right-icons form {
+    width: 100%;
+    order: 3;
+    margin-top: 4px;
+    flex-basis: 100%;
+  }
+
+  .search-wrapper {
+    display: flex;
+    width: 100%;
+    height: 32px;
+    max-width: 100%;
+  }
+
+  .search-input {
+    font-size: 13px;
+    padding: 0 6px 0 28px;
+  }
+
+  .dropdown {
+    width: 340px;
+    left: 0;
+    padding: 16px 20px;
+    box-sizing: border-box;
+  }
+  .dropdown::before { display: none; }
+
+  .image-container-1 {
+    width: calc(100% - 20px);
+    height: auto;
+    margin-left: 10px;
+    margin-right: 10px;
+    max-width: 100%;
+  }
+
+  .image-1 {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    box-sizing: border-box;
+  }
+
+  div[style*="bottom:calc(63.3%"] a {
+    font-size: 12px !important;
+    letter-spacing: 0.5px !important;
+    padding: 0 8px;
+    white-space: normal;
+  }
+
+  /* Windows containers sized for iPhone */
+  .windows-image-container,
+  .windows-image-container-1,
+  .windows-image-container-2 {
+    position: relative !important;
+    width: 90% !important;
+    max-width: 340px;
+    height: 220px !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    margin: 12px auto;
+    display: block;
+  }
+
+  .windows-image-container.enlarged {
+    width: 94% !important;
+    height: 280px !important;
+  }
+
+  .windows-image-content img {
+    max-height: 150px;
+    object-fit: contain;
+  }
+
+  div[style*="call me harle"] {
+    position: relative !important;
+    right: auto !important;
+    bottom: auto !important;
+    font-size: 28px !important;
+    text-align: center;
+    margin: 12px auto;
+    display: block;
+    transform: none !important;
+    white-space: normal;
+  }
+
+  .newsletter-section {
+    margin: 12px auto 20px auto !important;
+    padding: 0 10px;
+    max-width: 100%;
+  }
+
+  .newsletter-section form {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .newsletter-section button {
+    width: 100%;
+  }
+
+  .bottom-navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 6px 4px;
+    background: #fff;
+    border-top: 2px solid #000;
+    z-index: 1002;
+  }
+
+  .bottom-nav-links {
+    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bottom-nav-links a {
+    font-size: 9px;
+  }
+
+  .bottom-navbar .dropdown.dropup {
+    width: 160px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    width: calc(100% - 20px);
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 12px 15px;
+  }
+
+  .logo-link {
+    font-size: 18px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .image-container-1 {
+    width: calc(100% - 20px);
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .windows-image-container,
+  .windows-image-container-1,
+  .windows-image-container-2 {
+    width: 92% !important;
+    height: 200px !important;
+    max-width: 300px;
+  }
+
+  .windows-image-content img {
+    max-height: 130px;
+  }
+
+  div[style*="call me harle"] {
+    font-size: 24px !important;
+  }
+
+  .bottom-nav-links a {
+    font-size: 8px;
+  }
+
+  .search-wrapper {
+    height: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+
+
+<nav class="navbar">
+<ul class="nav-links">
+  <li class="nav-item">
+<a href="ag.html" class="nav-link">AG</a>
+<div class="dropdown">
+<div class="dropdown-content">
+<ul class="category-list">
+<li><a href="beltchain.html">Belt Chain</a></li>
+</ul>
+</div>
+</div>
+</li>
+</ul>
+
+<div class="logo-container">
+<a href="https://maisonharle.com" class="logo-link"><b><i> MAISON HARLE</i></b></a>
+</div> 
+
+<div class="right-icons">
+<a href="shopall.html" class="star-icon" title="Shop All"> ♢ </a>
+<form action="/search" method="get">
+<div class="search-wrapper">
+<input type="search" class="search-input" name="q" placeholder="Search for a product..." autocomplete="off" />
+<div class="search-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+<path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+<path d="M0 0h24v24H0V0z" fill="none"/>
+</svg>
+</div>
+<div class="suggestions">
+<ul></ul>
+</div>
+</div>
+</form>
+
+<a href="starredpage.html" class="star-icon"> ☆ </a>
+<a href="shoppingbag.html" class="shopping_bag-icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
+<path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+</svg>
+<span class="shopping_bag-badge" id="shopping_bag-badge"></span>
+</a>
+
+<a href="login.html" class="login-icon" id="loginIcon" style="display: flex; align-items: center; justify-content: center; width: 28px; height: 28px;">
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+    <circle cx="12" cy="7" r="4"/>
+  </svg>
+</a>
+</div>
+</nav>
+
+
+
+
+
+<div id="main" class="main"></div>
+<div class="image-container-1" style="position:relative;">
+<img class="image-1" src="images/image-1.jpg">
+<div style="position:absolute;bottom:calc(63.3% + 40px);left:50%;transform:translateX(-50%);text-align:center;z-index:4;">
+  <a href="drop01.html" style="font-size:22px;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;font-family:sans-serif;color:maroon;text-decoration:none;display:block;">DROP 01 — NOW AVAILABLE</a>
+</div>
+</div>
+
+<div class="windows-image-container windows-image-container-1" id="WindowsimgContainer1">
+<div class="title-bar" id="titleBar1">
+<span class="title">DROP 02</span>
+<div class="buttons">
+<button class="btn minimize-btn" id="minBtn1" onclick="toggleMinimize('WindowsimgContainer1')"></button>
+<button class="btn maximize-btn" id="maxBtn1" onclick="toggleEnlarge('WindowsimgContainer1', 'maxBtn1')"></button>
+<button class="btn close-btn" id="closeBtn1" onclick="closeWindow('WindowsimgContainer1')"></button>
+</div>
+</div>
+<div class="windows-image-content">
+<img src="images/whiteimage.jpg" />
+</div>
+</div>
+
+<div class="windows-image-container windows-image-container-2" id="WindowsimgContainer2">
+<div class="title-bar" id="titleBar2">
+<span class="title">"DROP 01"</span>
+<div class="buttons">
+<button class="btn minimize-btn" id="minBtn2" onclick="toggleMinimize('WindowsimgContainer2')"></button>
+<button class="btn maximize-btn" id="maxBtn2" onclick="toggleEnlarge('WindowsimgContainer2', 'maxBtn2')"></button>
+<button class="btn close-btn" id="closeBtn2" onclick="closeWindow('WindowsimgContainer2')"></button>
+</div>
+</div>
+<div class="windows-image-content">
+<img src=""/>
+</div>
+</div>
+
+
+
+
+
+
+<div style="position:absolute; right:8px; bottom:690px; font-family:'Italianno', cursive; font-size:72px; font-weight:400; color:#111; z-index:10; pointer-events:none; white-space:nowrap; letter-spacing:1px; transform:rotate(-0.8deg);">call me harle</div>
+
+<div class="newsletter-section" style="max-width:800px;margin:-231px auto 40px auto;padding:0 20px;text-align:left;font-family:sans-serif;">
+  <h2 style="font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;font-family:sans-serif;">NEWSLETTER</h2>
+  <form id="newsletterFormInline" style="display:flex;gap:0;">
+    <input type="email" placeholder="EMAIL" required style="flex:1;padding:12px;border:1px solid #ccc;font-size:14px;box-sizing:border-box;" />
+    <button type="submit" style="padding:12px 24px;background:#000;color:#fff;border:none;font-size:14px;text-transform:uppercase;cursor:pointer;">SUBSCRIBE</button>
+  </form>
+</div>
+
+<nav class="bottom-navbar">
+  <ul class="bottom-nav-links">
+    <li class="nav-item">
+      <a href="#" class="nav-link"> BOUTIQUE LOCATOR</a>
+      <div class="dropdown dropup">
+        <div class="dropdown-content">
+          <ul class="category-list">
+            <li><a href="bookanappointment.html">BOOK AN APPOINTMENT</a></li>
+          
+          </ul>
+        </div>
+      </div>
+    </li>
+
+    
+
+     <li class="nav-item">
+      <a href="https://www.instagram.com/maisonharlecom/" class="nav-link">2026 MAISON HARLE</a>
+    </li>
+
+    <li class="nav-item">
+      <a href="#" class="nav-link"> CLIENT SERVICES</a>
+      <div class="dropdown dropup">
+        <div class="dropdown-content">
+          <ul class="category-list">
+            <li><a href="terms.html">TERMS </a></li>
+          <li><a href="privacy.html">PRIVACY</a></li>
+            <li><a href="returnpolicy.html">RETURN POLICY</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+    
+     <li class="nav-item">
+      <a href="#" class="nav-link"> THE COMPANY</a>
+      <div class="dropdown dropup">
+        <div class="dropdown-content">
+          <ul class="category-list">
+            <li><a href="about.html">ABOUT </a></li>
+            <li><a href="careers.html">CAREERS</a></li>
+            <li><a href="#" id="openNewsletter">SUBSCRIBE</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+
+  </ul>
+</nav>
+
+<!-- Newsletter Modal -->
+<div id="newsletterModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>NEWSLETTER</h2>
+    <p>Stay up to date on sales, product releases, special offers and news by signing up for our newsletter.</p>
+    <form id="newsletterForm">
+      <input type="email" placeholder="EMAIL" required>
+      <button type="submit">SUBSCRIBE</button>
+    </form>
+  </div>
+</div>
+
+<script>
+const password = "harle";
+
+function checkPassword() {
+  const entered = document.getElementById("pw-input").value;
+  if (entered === password) {
+    document.getElementById("password-gate").style.display = "none";
+    document.body.style.overflow = "auto";
+  } else {
+    document.getElementById("error-msg").textContent = "Wrong password";
+  }
+}
+
+// Show the gate immediately
+// document.getElementById("password-gate").style.display = "flex";
+// document.body.style.overflow = "hidden";
+'use strict';
+document.documentElement.lang = navigator.language || navigator.userLanguage || 'en';
+
+const containerStates = {
+WindowsimgContainer1: { isMinimized: false, isEnlarged: false, originalWidth: '', originalHeight: '' },
+WindowsimgContainer2: { isMinimized: false, isEnlarged: false, originalWidth: '', originalHeight: '' }
+};
+
+function toggleMinimize(containerId) {
+const container = document.getElementById(containerId);
+const state = containerStates[containerId];
+if (state.isMinimized) {
+container.classList.remove('minimized');
+state.isMinimized = false;
+} else {
+container.classList.add('minimized');
+state.isMinimized = true;
+}
+}
+
+function toggleEnlarge(containerId, maxBtnId) {
+const container = document.getElementById(containerId);
+const maxBtn = document.getElementById(maxBtnId);
+const state = containerStates[containerId];
+if (state.isEnlarged) {
+container.style.width = state.originalWidth;
+container.style.height = state.originalHeight;
+container.classList.remove('enlarged');
+maxBtn.innerText = '□';
+state.isEnlarged = false;
+} else {
+state.originalWidth = container.style.width || getComputedStyle(container).width;
+state.originalHeight = container.style.height || getComputedStyle(container).height;
+container.classList.add('enlarged');
+maxBtn.innerText = '🗗';
+state.isEnlarged = true;
+}
+}
+
+function closeWindow(containerId) {
+document.getElementById(containerId).style.display = 'none';
+}
+
+function updateShoppingBagIcon() {
+  const cart = JSON.parse(localStorage.getItem('shoppingBagItems')) || [];
+  const totalItems = cart.reduce((sum, item) => sum + (Number(item.quantity) || 1), 0);
+  const bagIcon = document.querySelector('.shopping_bag-icon');
+  const badge = document.getElementById('shopping_bag-badge');
+  if (bagIcon) {
+    if (totalItems > 0) {
+      bagIcon.classList.add('filled');
+    } else {
+      bagIcon.classList.remove('filled');
+    }
+  }
+  if (badge) {
+    if (totalItems > 0) {
+      badge.textContent = totalItems;
+      badge.style.display = 'inline';
+    } else {
+      badge.textContent = '';
+      badge.style.display = 'none';
+    }
+  }
+}
+
+// Show correct bag count as soon as the homepage loads
+document.addEventListener('DOMContentLoaded', updateShoppingBagIcon);
+
+function toggleMenu() {
+var sidebar = document.getElementById("mySidebar");
+var main = document.getElementById("main");
+var currentWidth = parseFloat(getComputedStyle(sidebar).width);
+if (currentWidth > 0) {
+closeMenu();
+} else {
+openMenu();
+}
+}
+
+function openMenu() {
+document.getElementById("mySidebar").style.width = "11%";
+document.getElementById("mySidebar").style.border = "1px solid black";
+document.getElementById("main").style.marginLeft = "250px";
+}
+function closeMenu() {
+document.getElementById("mySidebar").style.width = "0";
+document.getElementById("mySidebar").style.border = "none";
+document.getElementById("main").style.marginLeft = "0";
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+const sections = [
+{ heading: 'company-heading', content: 'company-content' },
+{ heading: 'boutiques-heading', content: 'boutiques-content' },
+{ heading: 'connect-heading', content: 'connect-content' },
+{ heading: 'services-heading', content: 'services-content' },
+{ heading: 'shop-heading', content: 'shop-content' },
+{ heading: 'account-heading', content: 'account-content' }
+];
+
+sections.forEach(section => {
+const heading = document.getElementById(section.heading);
+const content = document.getElementById(section.content);
+const icon = heading.querySelector('.toggle-icon');
+
+if (heading && content && icon) {
+heading.addEventListener('click', function() {
+const isVisible = content.style.display === 'block';
+if (isVisible) {
+content.style.display = 'none';
+icon.textContent = '+';
+icon.classList.remove('rotated');
+} else {
+content.style.display = 'block';
+icon.textContent = '✝';
+icon.classList.add('rotated');
+}
+});
+}
+});
+});
+
+window.addEventListener('load', function() {
+if (localStorage.getItem('loggedIn') === 'true') {
+const username = localStorage.getItem('username');
+} else {
+}
+});
+
+function updateLoginIcon() {
+  const icon = document.getElementById('loginIcon');
+  if (!icon) return;
+  if (localStorage.getItem('loggedIn') === 'true') {
+    icon.href = 'myharle.html';
+    icon.classList.add('logged-in');
+  } else {
+    icon.href = 'login.html';
+    icon.classList.remove('logged-in');
+  }
+}
+
+// Run on page load
+document.addEventListener('DOMContentLoaded', updateLoginIcon);
+
+// Newsletter modal
+const modal = document.getElementById("newsletterModal");
+const openBtn = document.getElementById("openNewsletter");
+const closeBtn = document.querySelector("#newsletterModal .close");
+const inlineClose = document.getElementById("inlineClose");
+
+if (openBtn) {
+  openBtn.addEventListener("click", function(e) {
+    e.preventDefault();
+    modal.style.display = "block";
+  });
+}
+
+if (closeBtn) {
+  closeBtn.onclick = function() {
+    modal.style.display = "none";
+  };
+}
+
+if (inlineClose) {
+  inlineClose.onclick = function() {
+    document.getElementById("inlineNewsletter").style.display = "none";
+  };
+}
+
+window.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+};
+
+// Optional: prevent actual form submit for now (replace with your real newsletter service later)
+
+document.getElementById("newsletterFormInline")?.addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thanks — you're on the list.");
+  this.reset();
+});
+
+document.getElementById("newsletterForm")?.addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thanks — you're on the list.");
+  modal.style.display = "none";
+  this.reset();
+});
+
+
+<!-- Hide top navbar star icon unless logged in -->
+document.addEventListener('DOMContentLoaded', function() {
+  if (localStorage.getItem('loggedIn') !== 'true') {
+    document.querySelectorAll('a[href="starredpage.html"]').forEach(el => {
+      el.style.display = 'none';
+    });
+  }
+});
+<!-- End hide star icon -->
+
+</script>
+<script src="search.js"></script>
+</body>
+</html>{display: flex;
+align-items: center;
+justify-content: center;
+height: 24px;
+width: 24px;
+text-decoration: none;}
+
+.star-icon
+
+
+.star-icon.filled
+{color: black;}
+
+.shopping_bag-icon
+{cursor: pointer;
+position: relative;}
+
+.shopping_bag-icon svg
+{width: 22px;
+height: 22px;}
+
+.shopping_bag-badge {
+  position: absolute;
+  top: -10px;
+  right: -8px;
+  width: 16px;
+  height: 16px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #fff;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font-family: Arial, sans-serif;
+  z-index: 1;
+  line-height: 1;
+  text-align: center;
+  box-sizing: border-box;
+}
+.shopping_bag-badge:empty {
+  display: none;
+}
+
+.search-icon, .star-icon, .shopping_bag-icon, .login
+{font-size: 24px;
+color: #000;
+text-decoration: none;}
+
+.search-icon:hover, .star-icon:hover, .shopping_bag-icon:hover, .login
+{color: #666;}
+
+.login
+{margin-left: 20px;
+margin-right: 20px;
+cursor: pointer;
+font-size: 20px;
+font-family: Arial, sans-serif;
+color: black;
+text-transform: uppercase;} 
+
+.search-wrapper 
+{position: relative;
+width: 300px;
+height: 40px;
+display: flex;
+align-items: center;
+background: white;
+border-radius: 0;
+border: 1px solid #ccc;}
+
+.search-input 
+{width: 100%;
+padding: 0 10px 0 40px;
+border: none;
+outline: none;
+font-size: 16px;
+background: transparent;}
+
+.search-icon 
+{position: absolute;
+left: 10px;
+top: 50%;
+transform: translateY(-50%);
+width: 24px;
+height: 24px;
+pointer-events: none;}
+
+.search-icon svg 
+{fill: #666;}
+
+.suggestions
+{position: absolute;
+top: 100%;
+left: 0;
+background: white;
+border: 1px solid #ccc;
+width: 100%;
+max-height: 200px;
+overflow-y: auto;
+z-index: 1000;
+display: none;}
+
+.suggestions ul
+{list-style: none;
+padding: 0;
+margin: 0;}
+
+.suggestions li
+{padding: 10px;
+cursor: pointer;}
+
+.suggestions li:hover
+{background: #f0f0f0;}
+
+.login-icon.logged-in svg {
+  fill: #000;
+  stroke: none;
+}
+
+.wrapper 
+{flex: 1;
+display: flex;
+flex-direction: row;
+position: relative;
+height: 100%;}
+
+.login-form 
+{display: flex;
+flex-direction: column;
+gap: 10px;
+padding: 10px 0;
+position: relative;}
+
+.inputs-row 
+{display: flex;
+flex-direction: column;
+gap: 10px;
+width: 100%;}
+
+.input-group 
+{position: relative;
+display: flex;
+flex-direction: column;
+text-align: right;}
+
+.input-group label 
+{position: absolute;
+top: 50%;
+right: 10px;
+transform: translateY(-50%);
+font-size: 14px;
+color: #000;
+margin-bottom: 0px;
+font-weight: bold;
+pointer-events: none;
+transition: 0.3s ease;}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+top: -8px;
+right: 8px;
+font-size: 12px;
+color: #000;
+background: white;
+padding: 0 4px;
+}
+.input-group input {
+padding: 12px 10px 12px 10px;
+border: 1px solid #ccc;
+border-radius: 0;
+font-size: 16px;
+text-align: right;
+width: 100%;
+box-sizing: border-box;
+background: transparent;
+}
+.input-group input:focus {
+outline: none;
+border-color: #000;
+}
+.login-button {
+padding: 10px;
+background-color: #000;
+color: #fff;
+border: none;
+cursor: pointer;
+font-size: 16px;
+margin-top: 10px;
+text-align: right;
+width: 100%;
+}
+
+.login-button:hover {
+background-color: #333;
+}
+
+@media (max-width: 768px) {
+.inputs-row {
+flex-direction: column;
+gap: 10px;
+}
+.input-group {
+text-align: left;
+}
+.input-group label {
+right: auto;
+left: 10px;
+}
+.input-group input {
+text-align: left;
+}
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+left: 8px;
+right: auto;
+}
+}
+
+.image-container-1 
+{margin-top: 10px;
+margin-left: 0px;
+margin-right: 0px;
+margin-bottom: 0px;
+height: 4400px;
+width: 3009px; 
+box-sizing: border-box;
+display: grid;
+position: relative;
+z-index: 1;
+overflow: visible;}
+
+.image-1
+{width: 100%;
+height: 36.7%;
+object-fit: cover;
+display: block;
+z-index: 2;
+border: 2px solid black;}
+
+.windows-image-container 
+{border: 2px solid white;
+background-color: white;
+position: absolute;
+overflow: hidden;
+font-family: Arial, sans-serif;
+box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+margin-top: 1900px;
+z-index: 3;}
+
+.windows-image-container-1 
+{width: 700px;
+height: 800px;
+top: 150px;
+right: calc(50% - 1000px);}
+
+.windows-image-container-2 
+{width: 700px;
+height: 800px;
+top: 150px;
+left: calc(50% - 1000px);}
+
+.title-bar 
+{background: linear-gradient(to right, #000080, #1084d0);
+color: white;
+padding: 2px 2px 2px 5px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+user-select: none;}
+
+.title 
+{font-weight: bold;
+font-size: 12px;}
+
+.buttons
+{display: flex;}
+
+.btn 
+{width: 16px;
+height: 14px;
+background-color: #c0c0c0;
+border-top: 1px solid #ffffff;
+border-left: 1px solid #ffffff;
+border-bottom: 1px solid #808080;
+border-right: 1px solid #808080;
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+position: relative;
+font-size: 0;}
+
+.btn:active 
+{border-top: 1px solid #808080;
+border-left: 1px solid #808080;
+border-bottom: 1px solid #ffffff;
+border-right: 1px solid #ffffff;
+background-color: #c0c0c0;}
+
+.minimize-btn::before 
+{content: '';
+position: absolute;
+bottom: 1px;
+left: 50%;
+transform: translateX(-50%);
+width: 8px;
+height: 2px;
+background-color: #000;}
+
+.maximize-btn::before 
+{content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 8px;
+height: 8px;
+border: 1px solid #000;
+border-top: 2px solid #000;}
+
+.close-btn::before,
+.close-btn::after 
+{content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+width: 10px;
+height: 2px;
+background-color: #000;}
+
+.close-btn::before 
+{transform: translate(-50%, -50%) rotate(45deg);}
+
+.close-btn::after
+{transform: translate(-50%, -50%) rotate(-45deg);}
+
+.windows-image-content 
+{padding: 10px;  
+text-align: center;
+color: black;
+height: calc(100% - 25px);
+display: flex;
+flex-direction: column;
+justify-content: center;}
+
+.windows-image-content img 
+{max-width: 100%;
+height: auto;
+margin-bottom: 5px;}
+
+.minimized .windows-image-content 
+{display: none;}
+
+.minimized 
+{height: auto !important;}
+
+.enlarged 
+{width: 900px !important;
+height: 1000px !important;
+z-index: 1000;}
+
+.enlarged .windows-image-content 
+{height: calc(100% - 25px);
+padding: 10px;
+justify-content: center;
+overflow: auto;}
+
+.enlarged .windows-image-content img 
+{max-width: 100%;
+max-height: 80%;}
+
+body
+{position: relative;
+padding-bottom: 5px;
+margin-bottom: 0px;}
+
+.nav-item 
+{position: relative;}
+
+.nav-link 
+{cursor: pointer;}
+
+.dropdown 
+{display: none;
+position: absolute;
+top: 100%;
+left: -24%;
+width: 300px;
+background-color: #fff;
+color: #000;
+border: 1px solid #ccc;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+z-index: 1000;
+border-radius: 10px;
+padding: 20px;
+margin-top: 0;}
+
+.nav-item:hover > .dropdown {
+display: block;
+}
+.dropdown::before {
+content: '';
+position: absolute;
+top: -10px;
+left: 50%;
+transform: translateX(-50%);
+border-left: 10px solid transparent;
+border-right: 10px solid transparent;
+border-bottom: 10px solid #fff;
+}
+.dropdown-content {
+display: flex;
+flex-direction: column;
+}
+.category-list, .sub-list {
+list-style: none;
+padding: 0;
+margin-bottom: 20px;
+}
+.category-list li, .sub-list li {
+margin-bottom: 10px;
+}
+.category-list a, .sub-list a {
+color: #000;
+text-decoration: none;
+display: block;
+}
+.product-images {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.product-images img {
+width: 100%;
+height: auto;
+}
+@media (max-width: 768px) {
+.nav-links {
+flex-direction: column;
+}
+.dropdown {
+position: static;
+width: 100%;
+left: 0;
+}
+.dropdown::before {
+display: none;
+}
+}
+
+.product 
+{border: 1px solid #ccc;
+padding: 10px;
+margin: 10px;
+display: inline-block;}
+
+.image-container-2 
+{margin-top: 40px;
+margin-left: 0px;
+height: 100px;
+width: 300px; 
+margin-right: 0px;
+margin-bottom: 40px;
+box-sizing: border-box;
+display: grid;
+position: relative;
+z-index: 1;
+overflow: visible;}
+
+.image-2
+{width: 100%;
+object-fit: cover;
+display: block;
+z-index: 2;}
+
+.bottom-navbar {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border: none;
+  border-top: none;
+  padding: 15px 20px;
+  color: #000;
+  font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 1001;
+}
+
+.bottom-nav-links {
+  display: flex;
+  gap: 22px; /*14px*/
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bottom-nav-links a {
+  color: #000;
+  text-decoration: none;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.bottom-nav-links a:hover {
+  color: #666;
+}
+
+.bottom-navbar .nav-item {
+  position: relative;
+}
+
+.bottom-navbar .nav-item > .dropdown.dropup {
+  display: none;
+  position: absolute;
+ bottom: calc(100% + 12px) !important;  /* forces it upward */
+  top: auto !important;      /* cancels the top: 100% from the other rule */
+  left: -10;
+  width: 254.5px;
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #ccc;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+.bottom-navbar .nav-item:hover > .dropdown.dropup {
+  display: block;
+}
+
+.bottom-navbar .boutique-dropup {
+  width: 250px;   /* or whatever width you want */
+}
+
+.bottom-navbar .dropdown.dropup::before {
+  display: none !important;
+}
+
+.bottom-navbar .dropdown.dropup::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0px;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #fff;
+  filter: drop-shadow(0 1px 0 #ccc);
+  z-index: 3;
+}
+.bottom-navbar .dropdown.dropup .category-list a,
+.bottom-navbar .dropdown.dropup .category-list li a {
+  font-size: 20px !important;
+  text-transform: none;
+  font-weight: normal;
+}
+
+.bottom-navbar .nav-item::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  height: 30px;
+  background: transparent;
+  z-index: 1;
+}
+
+.bottom-navbar .dropdown-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bottom-navbar .category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bottom-navbar .category-list li {
+  margin-bottom: 10px;
+}
+
+.bottom-navbar .category-list a {
+  color: #000;
+  text-decoration: none;
+  display: block;
+  font-size: 20px;
+  text-transform: none;
+}
+
+/* Newsletter Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 40px 30px;
+  border: 2px solid #000;
+  width: 90%;
+  max-width: 420px;
+  position: relative;
+  font-family: Arial, sans-serif;
+  text-align: left;
+}
+
+.modal-content h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.modal-content p {
+  margin: 0 0 24px 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.modal-content input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #333;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;
+}
+
+.close:hover {
+  color: #666;
+}
+
+/* ========== iPHONE / MOBILE RESPONSIVE ========== */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
     padding-bottom: 70px;
   }
 
