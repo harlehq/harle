@@ -1337,6 +1337,16 @@ function checkPassword() {
   }
 }
 
+// Set image-container-1 image to images/image-1.jpg on iPhone
+function setMobileHeroImage() {
+  if (window.innerWidth <= 768) {
+    const img1 = document.querySelector('.image-container-1 .image-1');
+    if (img1) img1.src = 'images/image-1.jpg';
+  }
+}
+document.addEventListener('DOMContentLoaded', setMobileHeroImage);
+window.addEventListener('resize', setMobileHeroImage);
+
 // Show the gate immediately
 // document.getElementById("password-gate").style.display = "flex";
 // document.body.style.overflow = "hidden";
