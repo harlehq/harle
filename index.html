@@ -762,15 +762,15 @@ z-index: 2;}
     align-items: center;
     padding: 6px 10px;
     max-width: none;
-    width: calc(100% - 0.02px);
-    margin-left: 0.01px;
-    margin-right: 0.01px;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
     flex-wrap: nowrap;
     gap: 0;
     box-sizing: border-box;
     position: relative;
-    max-height: 38px;
-    height: 38px;
+    max-height: 39px;
+    height: 39px;
   }
 
   .nav-links {
@@ -944,7 +944,7 @@ z-index: 2;}
     display: inline-block !important;
   }
 
-  /* Windows containers: stacked, centered, ~25% bigger */
+  /* Windows containers: force left alignment */
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
@@ -953,25 +953,30 @@ z-index: 2;}
     max-width: none !important;
     height: 350px !important;
     top: auto !important;
-    left: auto !important;
+    left: 0 !important;
     right: auto !important;
-    margin: 0 0 10px 0.01px !important;
+    margin: 0 0 10px 0 !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
     display: block !important;
-    float: none !important;
+    float: left !important;
     clear: both !important;
     box-sizing: border-box;
+    transform: none !important;
   }
 
   .windows-image-container-1 {
-    margin-left: 0.01px !important;
+    margin-left: 0 !important;
     margin-right: auto !important;
     margin-bottom: 10px !important;
+    float: left !important;
   }
 
   .windows-image-container-2 {
-    margin-left: 0.01px !important;
+    margin-left: 0 !important;
     margin-right: auto !important;
     margin-bottom: 135px !important;
+    float: left !important;
   }
 
   /* Clear floats so content below drops under both */
@@ -1002,7 +1007,7 @@ z-index: 2;}
     top: auto !important;
     font-size: 24px !important;
     text-align: right !important;
-    margin: -10px 4px 25px auto !important;
+    margin: -10px 4px 55px auto !important;
     display: block !important;
     clear: both !important;
     transform: none !important;
@@ -1147,9 +1152,12 @@ z-index: 2;}
     width: 70% !important;
     max-width: none !important;
     height: 350px !important;
-    float: none !important;
+    float: left !important;
     display: block !important;
-    margin: 0 auto 10px auto !important;
+    margin: 0 0 10px 0 !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    left: 0 !important;
   }
 
   .windows-image-container-2 {
