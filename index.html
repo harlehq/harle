@@ -760,7 +760,7 @@ z-index: 2;}
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 8px 10px;
+    padding: 6px 10px;
     max-width: none;
     width: calc(100% - 0.02px);
     margin-left: 0.01px;
@@ -769,6 +769,8 @@ z-index: 2;}
     gap: 0;
     box-sizing: border-box;
     position: relative;
+    max-height: 38px;
+    height: 38px;
   }
 
   .nav-links {
@@ -781,7 +783,7 @@ z-index: 2;}
   }
 
   .nav-links a {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   /* Truly center the logo */
@@ -797,20 +799,33 @@ z-index: 2;}
   }
 
   .logo-link {
-    font-size: 18px;
+    font-size: 18.5px;
     pointer-events: auto;
   }
 
-  /* Right icons tighter, same size and thickness, one line */
+  /* Right icons: rhombus, star (if logged in), bag, profile — pushed right */
   .right-icons {
     display: flex;
     align-items: center;
-    gap: 0;
+    gap: 1px;
     order: 2;
     margin: 0;
     margin-left: auto;
+    margin-right: -16px;
     flex: 0 0 auto;
     z-index: 2;
+  }
+
+  .right-icons a,
+  .right-icons .login-icon {
+    font-size: 14px;
+    width: 22px !important;
+    height: 22px !important;
+    min-width: 22px;
+    min-height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .right-icons a {
@@ -836,19 +851,26 @@ z-index: 2;}
     font-size: 16px;
   }
 
-  /* Search becomes just an icon, same size — keep natural order after rhombus */
+  /* Icon order: rhombus, star, bag, profile. Hide search. */
   .right-icons form {
-    width: auto;
-    order: 1;
-    margin: 0;
-    flex-basis: auto;
-    display: flex;
-    align-items: center;
+    display: none;
   }
 
   .right-icons a[title="Shop All"] {
-    order: 0;
-    margin-left: 4px;
+    order: 1;
+    margin-left: 10px;
+  }
+
+  .right-icons a[href="starredpage.html"] {
+    order: 2;
+  }
+
+  .right-icons .shopping_bag-icon {
+    order: 3;
+  }
+
+  .right-icons .login-icon {
+    order: 4;
   }
 
   .search-wrapper {
@@ -933,18 +955,23 @@ z-index: 2;}
     top: auto !important;
     left: auto !important;
     right: auto !important;
-    margin: 0 auto 10px auto !important;
+    margin: 0 0 10px 0.01px !important;
     display: block !important;
     float: none !important;
     clear: both !important;
     box-sizing: border-box;
   }
 
-  .windows-image-container-1,
-  .windows-image-container-2 {
-    margin-left: auto !important;
+  .windows-image-container-1 {
+    margin-left: 0.01px !important;
     margin-right: auto !important;
     margin-bottom: 10px !important;
+  }
+
+  .windows-image-container-2 {
+    margin-left: 0.01px !important;
+    margin-right: auto !important;
+    margin-bottom: 135px !important;
   }
 
   /* Clear floats so content below drops under both */
@@ -1042,11 +1069,27 @@ z-index: 2;}
     width: max-content;
     min-width: 0;
     max-width: 90vw;
-    padding: 6px 10px;
+    padding: 4px 6px;
     left: 50%;
     transform: translateX(-50%);
     text-align: center;
     box-sizing: border-box;
+  }
+
+  /* Individual dropup sizes */
+  .bottom-navbar .dropup-boutique {
+    padding: 3px 1px;
+    max-width: none;
+  }
+
+  .bottom-navbar .dropup-services {
+    padding: 4px 6px;
+    max-width: 100px;
+  }
+
+  .bottom-navbar .dropup-company {
+    padding: 4px 6px;
+    max-width: 90px;
   }
 
   .bottom-navbar .dropdown.dropup .category-list a,
@@ -1073,11 +1116,11 @@ z-index: 2;}
   }
 
   .logo-link {
-    font-size: 18px;
+    font-size: 18.5px;
   }
 
   .nav-links a {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .right-icons a {
@@ -1110,7 +1153,8 @@ z-index: 2;}
   }
 
   .windows-image-container-2 {
-    margin-bottom: 45px !important;
+    margin-left: 0.01px !important;
+    margin-bottom: 135px !important;
   }
 
   .windows-image-content img {
@@ -1307,7 +1351,7 @@ z-index: 2;}
   <ul class="bottom-nav-links">
     <li class="nav-item">
       <a href="#" class="nav-link"> BOUTIQUE LOCATOR</a>
-      <div class="dropdown dropup">
+      <div class="dropdown dropup dropup-boutique">
         <div class="dropdown-content">
           <ul class="category-list">
             <li><a href="bookanappointment.html">BOOK AN APPOINTMENT</a></li>
@@ -1325,7 +1369,7 @@ z-index: 2;}
 
     <li class="nav-item">
       <a href="#" class="nav-link"> CLIENT SERVICES</a>
-      <div class="dropdown dropup">
+      <div class="dropdown dropup dropup-services">
         <div class="dropdown-content">
           <ul class="category-list">
             <li><a href="terms.html">TERMS </a></li>
@@ -1339,7 +1383,7 @@ z-index: 2;}
     
      <li class="nav-item">
       <a href="#" class="nav-link"> THE COMPANY</a>
-      <div class="dropdown dropup">
+      <div class="dropdown dropup dropup-company">
         <div class="dropdown-content">
           <ul class="category-list">
             <li><a href="about.html">ABOUT </a></li>
