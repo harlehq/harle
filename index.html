@@ -836,14 +836,19 @@ z-index: 2;}
     font-size: 16px;
   }
 
-  /* Search becomes just an icon, same size */
+  /* Search becomes just an icon, same size — keep natural order after rhombus */
   .right-icons form {
     width: auto;
-    order: 0;
+    order: 1;
     margin: 0;
     flex-basis: auto;
     display: flex;
     align-items: center;
+  }
+
+  .right-icons a[title="Shop All"] {
+    order: 0;
+    margin-left: 4px;
   }
 
   .search-wrapper {
@@ -1022,19 +1027,40 @@ z-index: 2;}
   }
 
   .bottom-nav-links {
-    gap: 4px;
-    flex-wrap: wrap;
+    gap: 3px;
+    flex-wrap: nowrap;
     justify-content: center;
+    white-space: nowrap;
   }
 
   .bottom-nav-links a {
-    font-size: 13px;
+    font-size: 10px;
+    white-space: nowrap;
   }
 
   .bottom-navbar .dropdown.dropup {
-    width: 160px;
+    width: max-content;
+    min-width: 0;
+    max-width: 90vw;
+    padding: 6px 10px;
     left: 50%;
     transform: translateX(-50%);
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .bottom-navbar .dropdown.dropup .category-list a,
+  .bottom-navbar .dropdown.dropup .category-list li a {
+    font-size: 10px !important;
+    padding: 2px 0;
+    text-align: center;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .bottom-navbar .dropdown.dropup .category-list li {
+    margin-bottom: 2px;
+    text-align: center;
   }
 }
 
@@ -1097,7 +1123,7 @@ z-index: 2;}
   }
 
   .bottom-nav-links a {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .search-wrapper {
@@ -1112,7 +1138,7 @@ z-index: 2;}
   width: 100%;
   height: 100%;
   background: #fff;
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: center;
   z-index: 9999;
