@@ -752,21 +752,29 @@ z-index: 2;}
 @media (max-width: 768px) {
   body {
     overflow-x: hidden;
-    padding-bottom: 80px;
+    padding-bottom: 70px;
   }
 
   .navbar {
-    margin: 8px;
-    padding: 12px 14px;
+    margin: 6px;
+    padding: 10px 12px;
     flex-wrap: wrap;
+    gap: 8px;
   }
 
+  /* Show AG link */
   .nav-links {
-    display: none;
+    display: flex;
+    gap: 8px;
+    order: 0;
+  }
+
+  .nav-links a {
+    font-size: 14px;
   }
 
   .logo-link {
-    font-size: 22px;
+    font-size: 18px;
   }
 
   .logo-container {
@@ -778,12 +786,29 @@ z-index: 2;}
   }
 
   .right-icons {
-    gap: 8px;
+    gap: 6px;
     order: 2;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  /* Show and fit search bar */
+  .right-icons form {
+    width: 100%;
+    order: 3;
+    margin-top: 4px;
   }
 
   .search-wrapper {
-    display: none;
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    height: 36px;
+  }
+
+  .search-input {
+    font-size: 14px;
+    padding: 0 8px 0 32px;
   }
 
   .image-container-1 {
@@ -795,52 +820,58 @@ z-index: 2;}
   .image-1 {
     width: 100%;
     height: auto;
-    min-height: 60vh;
+    min-height: 50vh;
     object-fit: cover;
   }
 
   /* Scale the DROP 01 overlay text */
   div[style*="bottom:calc(63.3%"] a {
-    font-size: 14px !important;
-    letter-spacing: 1px !important;
-    padding: 0 12px;
+    font-size: 13px !important;
+    letter-spacing: 0.5px !important;
+    padding: 0 10px;
     white-space: normal;
   }
 
+  /* Smaller Windows image containers for iPhone */
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
     position: relative !important;
-    width: 92% !important;
-    max-width: 400px;
-    height: 420px !important;
+    width: 88% !important;
+    max-width: 320px;
+    height: 280px !important;
     top: auto !important;
     left: auto !important;
     right: auto !important;
-    margin: 16px auto;
+    margin: 12px auto;
     display: block;
   }
 
   .windows-image-container.enlarged {
-    width: 96% !important;
-    height: 520px !important;
+    width: 92% !important;
+    height: 360px !important;
+  }
+
+  .windows-image-content img {
+    max-height: 200px;
+    object-fit: contain;
   }
 
   div[style*="call me harle"] {
     position: relative !important;
     right: auto !important;
     bottom: auto !important;
-    font-size: 42px !important;
+    font-size: 32px !important;
     text-align: center;
-    margin: 20px auto;
+    margin: 16px auto;
     display: block;
     transform: none !important;
     white-space: normal;
   }
 
   .newsletter-section {
-    margin: 20px auto 30px auto !important;
-    padding: 0 16px;
+    margin: 16px auto 24px auto !important;
+    padding: 0 12px;
     max-width: 100%;
   }
 
@@ -859,24 +890,24 @@ z-index: 2;}
     left: 0;
     right: 0;
     margin: 0;
-    padding: 10px 8px;
+    padding: 8px 4px;
     background: #fff;
     border-top: 2px solid #000;
     z-index: 1002;
   }
 
   .bottom-nav-links {
-    gap: 12px;
+    gap: 6px;
     flex-wrap: wrap;
     justify-content: center;
   }
 
   .bottom-nav-links a {
-    font-size: 13px;
+    font-size: 10px;
   }
 
   .bottom-navbar .dropdown.dropup {
-    width: 220px;
+    width: 180px;
     left: 50%;
     transform: translateX(-50%);
   }
@@ -884,21 +915,35 @@ z-index: 2;}
 
 @media (max-width: 480px) {
   .logo-link {
-    font-size: 18px;
+    font-size: 16px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
   }
 
   .windows-image-container,
   .windows-image-container-1,
   .windows-image-container-2 {
-    height: 340px !important;
+    width: 90% !important;
+    height: 240px !important;
+    max-width: 280px;
+  }
+
+  .windows-image-content img {
+    max-height: 160px;
   }
 
   div[style*="call me harle"] {
-    font-size: 36px !important;
+    font-size: 28px !important;
   }
 
   .bottom-nav-links a {
-    font-size: 11px;
+    font-size: 9px;
+  }
+
+  .search-wrapper {
+    height: 36px;
   }
 }
 </style>
