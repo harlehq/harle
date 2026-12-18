@@ -758,16 +758,17 @@ z-index: 2;}
   /* Compact top navbar — exact dimensions from reference */
   .navbar {
     flex-direction: row;
-    justify-content: flex-start;
+    justify-content: space-between;
     align-items: center;
-    padding: 12px 15px;
+    padding: 8px 10px;
     max-width: none;
     width: calc(100% - 0.02px);
     margin-left: 0.01px;
     margin-right: 0.01px;
-    flex-wrap: wrap;
-    gap: 6px;
+    flex-wrap: nowrap;
+    gap: 0;
     box-sizing: border-box;
+    position: relative;
   }
 
   .nav-links {
@@ -775,44 +776,58 @@ z-index: 2;}
     gap: 2px;
     order: 0;
     margin: 0;
+    flex: 0 0 auto;
+    z-index: 2;
   }
 
   .nav-links a {
     font-size: 11px;
   }
 
+  /* Truly center the logo */
   .logo-container {
-    position: static;
-    transform: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
     order: 1;
-    flex: 1;
+    flex: none;
     text-align: center;
+    z-index: 1;
+    pointer-events: none;
   }
 
   .logo-link {
-    font-size: 20px;
+    font-size: 16px;
+    pointer-events: auto;
   }
 
-  /* Right icons same size as AG — tight spacing */
+  /* Right icons tighter, same size and thickness, one line */
   .right-icons {
     display: flex;
     align-items: center;
-    gap: 2px;
+    gap: 0;
     order: 2;
     margin: 0;
+    margin-left: auto;
+    flex: 0 0 auto;
+    z-index: 2;
   }
 
   .right-icons a {
-    font-size: 11px;
-    width: auto;
-    height: auto;
-    min-width: 20px;
-    min-height: 20px;
+    font-size: 14px;
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    min-height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .right-icons a svg {
     width: 16px;
     height: 16px;
+    stroke-width: 2;
   }
 
   .right-icons .star-icon,
@@ -821,7 +836,7 @@ z-index: 2;}
     font-size: 16px;
   }
 
-  /* Search becomes just an icon */
+  /* Search becomes just an icon, same size */
   .right-icons form {
     width: auto;
     order: 0;
@@ -832,12 +847,13 @@ z-index: 2;}
   }
 
   .search-wrapper {
-    width: auto;
-    height: auto;
+    width: 22px;
+    height: 22px;
     border: none;
     background: transparent;
     display: flex;
     align-items: center;
+    justify-content: center;
   }
 
   .search-input {
@@ -1031,7 +1047,7 @@ z-index: 2;}
   }
 
   .logo-link {
-    font-size: 18px;
+    font-size: 15px;
   }
 
   .nav-links a {
