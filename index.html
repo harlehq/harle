@@ -945,23 +945,21 @@ z-index: 2;}
 
   .image-container-1 {
     width: calc(100% - 2px);
-    height: auto;
+    height: 250px;
     margin-left: 1px;
     margin-right: 1px;
     margin-bottom: 150px;
     max-width: 100%;
     border: 1px solid #000;
+    overflow: hidden;
   }
 
   .image-1 {
     border: none;
-  }
-
-  .image-1 {
     width: 100%;
-    height: auto;
-    object-fit: contain;
-    box-sizing: border-box;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
   }
 
   /* DROP 01 text: one line, directly above bottom border with 2px margin */
@@ -1181,6 +1179,7 @@ z-index: 2;}
 
   .image-container-1 {
     width: calc(100% - 2px);
+    height: 220px;
     margin-left: 1px;
     margin-right: 1px;
     margin-bottom: 150px;
